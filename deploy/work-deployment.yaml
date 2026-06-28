@@ -21,5 +21,6 @@ spec:
           value: saythx-redis
         - name: REDIS_PORT
           value: "6379"
-        image: taobeier/saythx-work
+        image: huidongyin/saythx-work
+        imagePullPolicy: IfNotPresent
         name: work

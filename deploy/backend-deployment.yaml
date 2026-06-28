@@ -19,7 +19,8 @@ spec:
       - env:
         - name: REDIS_HOST
           value: saythx-redis
-        image: taobeier/saythx-be
+        image: huidongyin/saythx-be
+        imagePullPolicy: IfNotPresent
         name: backend
         ports:
         - containerPort: 8080

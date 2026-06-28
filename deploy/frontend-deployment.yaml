@@ -15,7 +15,8 @@ spec:
         app: frontend
     spec:
       containers:
-      - image: taobeier/saythx-fe
+      - image: huidongyin/saythx-fe
+        imagePullPolicy: IfNotPresent
         name: frontend
         ports:
         - containerPort: 80
